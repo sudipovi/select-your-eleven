@@ -1,0 +1,122 @@
+[
+  {
+    "player-image": "https://example.com/players/virat_kohli.jpg",
+    "player-name": "Virat Kohli",
+    "player-country": "India",
+    "player-role": "Batsman",
+    "rating": 92,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm medium",
+    "price": 1200000
+  },
+  {
+    "player-image": "https://example.com/players/steve_smith.jpg",
+    "player-name": "Steve Smith",
+    "player-country": "Australia",
+    "player-role": "Batsman",
+    "rating": 88,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm leg spin",
+    "price": 950000
+  },
+  {
+    "player-image": "https://example.com/players/babar_azam.jpg",
+    "player-name": "Babar Azam",
+    "player-country": "Pakistan",
+    "player-role": "Batsman",
+    "rating": 91,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm off break",
+    "price": 1100000
+  },
+  {
+    "player-image": "https://example.com/players/kane_williamson.jpg",
+    "player-name": "Kane Williamson",
+    "player-country": "New Zealand",
+    "player-role": "Batsman",
+    "rating": 87,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm off break",
+    "price": 980000
+  },
+  {
+    "player-image": "https://example.com/players/jasprit_bumrah.jpg",
+    "player-name": "Jasprit Bumrah",
+    "player-country": "India",
+    "player-role": "Bowler",
+    "rating": 90,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm fast",
+    "price": 1050000
+  },
+  {
+    "player-image": "https://example.com/players/mohammad_rizwan.jpg",
+    "player-name": "Mohammad Rizwan",
+    "player-country": "Pakistan",
+    "player-role": "Wicket-Keeper",
+    "rating": 85,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "N/A",
+    "price": 870000
+  },
+  {
+    "player-image": "https://example.com/players/ben_stokes.jpg",
+    "player-name": "Ben Stokes",
+    "player-country": "England",
+    "player-role": "All-Rounder",
+    "rating": 89,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Right-arm fast-medium",
+    "price": 1120000
+  },
+  {
+    "player-image": "https://example.com/players/shakib_al_hasan.jpg",
+    "player-name": "Shakib Al Hasan",
+    "player-country": "Bangladesh",
+    "player-role": "All-Rounder",
+    "rating": 86,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Left-arm orthodox",
+    "price": 920000
+  },
+  {
+    "player-image": "https://example.com/players/david_warner.jpg",
+    "player-name": "David Warner",
+    "player-country": "Australia",
+    "player-role": "Batsman",
+    "rating": 84,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "Right-arm leg spin",
+    "price": 880000
+  },
+  {
+    "player-image": "https://example.com/players/andre_russell.jpg",
+    "player-name": "Andre Russell",
+    "player-country": "West Indies",
+    "player-role": "All-Rounder",
+    "rating": 82,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm fast-medium",
+    "price": 930000
+  },
+  {
+    "player-image": "https://example.com/players/rashid_khan.jpg",
+    "player-name": "Rashid Khan",
+    "player-country": "Afghanistan",
+    "player-role": "Bowler",
+    "rating": 89,
+    "batting-style": "Right-hand bat",
+    "bowling-style": "Right-arm leg spin",
+    "price": 1010000
+  },
+  {
+    "player-image": "https://example.com/players/quinton_de_kock.jpg",
+    "player-name": "Quinton de Kock",
+    "player-country": "South Africa",
+    "player-role": "Wicket-Keeper",
+    "rating": 83,
+    "batting-style": "Left-hand bat",
+    "bowling-style": "N/A",
+    "price": 860000
+  }
+]
