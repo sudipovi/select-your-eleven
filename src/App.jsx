@@ -1,6 +1,10 @@
 import './App.css'
+import AvailablePlayer from './assets/componentes/AvailablePlayers/AvailablePlayer'
+
+import SelectedPlayer from './assets/componentes/SelectedPlayers/SelectedPlayer'
 import navImg from "./assets/logo.png"
 import coinImg from "./assets/coin.png"
+
 
 // http://localhost:5173/
 
@@ -21,6 +25,9 @@ function App() {
             <img src={coinImg} alt="" className='w-8 h-8 '/>
           </div>
       </div>
+
+      <AvailablePlayer></AvailablePlayer>
+      <SelectedPlayer></SelectedPlayer>
     </>
   )
 }
