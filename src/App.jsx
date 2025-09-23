@@ -4,11 +4,19 @@ import AvailablePlayer from './assets/componentes/AvailablePlayers/AvailablePlay
 import SelectedPlayer from './assets/componentes/SelectedPlayers/SelectedPlayer'
 import navImg from "./assets/logo.png"
 import coinImg from "./assets/coin.png"
+import { Suspense } from 'react'
+
+const fetchPlayer = async () =>{
+  const res = await fetch("/player.json")
+  return res.json()
+}
 
 
 // http://localhost:5173/
 
 function App() {
+
+  const playersPromise = fetchPlayer()
   
 
   return (
@@ -26,8 +34,10 @@ function App() {
           </div>
       </div>
 
-      <AvailablePlayer></AvailablePlayer>
-      <SelectedPlayer></SelectedPlayer>
+      <Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
+        <AvailablePlayer playersPromise={playersPromise}></AvailablePlayer>
+      </Suspense>
+      {/* <SelectedPlayer></SelectedPlayer> */}
     </>
   )
 }
