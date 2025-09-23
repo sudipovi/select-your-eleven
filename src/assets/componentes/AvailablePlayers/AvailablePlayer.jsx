@@ -6,7 +6,7 @@ const AvailablePlayer = ({playersPromise}) => {
     console.log(playerData)
     return (
     
-        <div className='max-w-[1200px] mx-auto grid grid-cols-3 gap-4'>
+        <div className='max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-3 gap-4'>
 
             {
                 playerData.map(player=> <div className="card bg-base-100 w-96 shadow-sm">

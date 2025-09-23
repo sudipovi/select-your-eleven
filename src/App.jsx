@@ -4,7 +4,7 @@ import AvailablePlayer from './assets/componentes/AvailablePlayers/AvailablePlay
 import SelectedPlayer from './assets/componentes/SelectedPlayers/SelectedPlayer'
 import navImg from "./assets/logo.png"
 import coinImg from "./assets/coin.png"
-import { Suspense } from 'react'
+import { Suspense, useState } from 'react'
 
 const fetchPlayer = async () =>{
   const res = await fetch("/player.json")
@@ -17,6 +17,7 @@ const fetchPlayer = async () =>{
 function App() {
 
   const playersPromise = fetchPlayer()
+  const [toggle,setToggle] = useState(true)
   
 
   return (
@@ -34,10 +35,25 @@ function App() {
           </div>
       </div>
 
-      <Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
+      {/* Available & Selected */}
+      <div className='max-w-[1200px] mx-auto flex justify-between my-5'>
+        <div>
+          <h1 className='font-bold text-xl'>Available Players</h1>
+        </div>
+        <div>
+          <button className='font-bold w-30 btn py-3 px-4 border-1 border-gray-400 rounded-md mr-2 bg-[#E7FE29]'>Available</button>
+          <button className='font-bold w-30 btn py-3 px-4 border-1 border-gray-400 rounded-md '>Selected</button>
+        </div>
+      </div>
+
+      {
+        toggle === true ? <Suspense fallback={<span className="loading loading-dots loading-xl"></span>}>
         <AvailablePlayer playersPromise={playersPromise}></AvailablePlayer>
-      </Suspense>
-      {/* <SelectedPlayer></SelectedPlayer> */}
+      </Suspense> : <SelectedPlayer></SelectedPlayer>
+      }
+
+
+      
     </>
   )
 }
